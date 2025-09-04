@@ -1,0 +1,170 @@
+/**
+ * file: css/css.css
+ * purpose: styling
+ **/
+
+/* Remove whitespace on top of certain browsers */
+* {
+  margin: 150;
+  padding: 30;
+  box-sizing: border-box;
+  background-color: rgb(253, 252, 252);
+}
+body{
+  /* skrifttype */
+  font-family: sans-serif;
+  /* ramme omkring tekst */
+border-block-start-style: none;
+/* skriftstørrelse */
+  font-size: 1rem;
+  
+}
+
+/* Define variables in the :root */
+ 
+
+/* Use your variables on elements along these lines */
+/*
+:root {
+  --contrast: lime;
+  --backgr: #000;
+}
+
+--- You can use the variables like this ---
+
+ main {
+   color: var(--contrast);
+   background-color: var(--backgr);
+ }
+*/
+
+
+h1{
+  color: rgb(2, 2, 1);
+  text-shadow:rgb(169, 188, 242) 1px 1px;
+  /* skrifttype */
+  font-family: Arial, Helvetica, sans-serif;
+  /* Skriftstørrelse */
+  font-size: 2,5.0rem;
+  padding: 1px;
+  border-radius: 15px;
+  border-color: white;
+ 
+  
+}
+
+h2{
+  color:rgb(54, 53, 51);
+  display: flex;
+
+  justify-content: left;
+}
+
+aside{
+  display: flex;
+  justify-content: left;
+  color: aliceblue;
+}
+
+p{
+  color:rgb(209, 172, 157);
+ 
+}
+
+/* Billeder i 100% */
+img{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+
+.flex{
+  /* Få navigationen til at være horisontal */
+  display:flex;
+  /* Centrer navigationen */
+  justify-content: center;
+}
+
+.menuflex{
+  display:flex;
+}
+
+#topNav {
+  background-color: rgb(255, 255, 255);
+  color: #494787;
+  
+}
+
+#topNav a{
+  color: rgb(68, 77, 200);
+  font-size: 2rem;
+
+  /* Laver kasse om links */
+  border-style: outset;
+
+  /* Fjerner streg under links */
+text-decoration: none;
+
+display: flex;
+padding: 5px;
+border-width: 5px;
+border-color: #c2d0f4;
+border-radius: 15px;
+
+
+}
+
+#topNav a:hover {
+  color: rgb(255, 255, 255);
+  background-color: blue;
+}
+
+/* hero sektionen styles */
+header{
+  height: 100vh;
+  background-color: rgb(221, 13, 55);
+  
+/* herobillede i baggrunden */  
+  background-image: url('../images/sejhero.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+
+  /* Strækker billedet ud */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+
+  /* Læg teksten i midten vertikalt og horisontalt */
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+footer{
+  color: rgb(109, 107, 206);
+}
+
+/* RESPONSIVT DESIGN */
+
+/* Mobile enheder */
+@media (max-width: 600px){
+  body
+   {background-color: rgb(239, 184, 157);}
+   #stemning {
+    display:block;
+   }
+}
+/* Tablets og Ipads */
+@media (min-width: 601px) and (max-midth: 1024px) {
+  body
+   {background-color: rgb(235, 161, 124);}
+   #stemning {
+    display:block;
+   }
+}
